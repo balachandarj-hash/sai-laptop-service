@@ -21,6 +21,8 @@ npm run dev
 - `why.html` — Why Choose Us
 - `gallery.html` — Gallery
 - `blog.html` — Blog index
+- `blog-popup-windows.html` — Pop-up Windows That Will Not Leave the Laptop Screen
+- `blog-slow-after-update.html` — A Laptop That Became Slow Right After an Update
 - `blog-blue-screen.html` — A Laptop That Shows a Blue Screen and Restarts
 - `blog-hdmi-no-picture.html` — A Laptop That Will Not Show a Picture on Another Screen
 - `blog-usb-ports-dead.html` — USB Ports That No Longer See a Mouse or a Drive
