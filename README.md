@@ -21,6 +21,24 @@ npm run dev
 - `why.html` — Why Choose Us
 - `gallery.html` — Gallery
 - `blog.html` — Blog index
+- `blog-popup-windows.html` — Pop-up Windows That Will Not Leave the Laptop Screen
+- `blog-slow-after-update.html` — A Laptop That Became Slow Right After an Update
+- `blog-blue-screen.html` — A Laptop That Shows a Blue Screen and Restarts
+- `blog-hdmi-no-picture.html` — A Laptop That Will Not Show a Picture on Another Screen
+- `blog-usb-ports-dead.html` — USB Ports That No Longer See a Mouse or a Drive
+- `blog-touchpad-dead.html` — A Touchpad That Clicks but Will Not Move the Pointer
+- `blog-no-sound.html` — A Laptop With No Sound From the Speakers
+- `blog-wifi-drops.html` — Laptop Wi-Fi That Drops in the Same Room
+- `blog-loud-fan.html` — A Laptop Fan That Never Goes Quiet
+- `blog-overheating-shutdown.html` — A Laptop That Switches Off When It Gets Hot
+- `blog-charging-only-when-held.html` — A Laptop That Charges Only When the Plug Is Held
+- `blog-sticky-keys.html` — Laptop Keys That Stick or Type the Wrong Letter
+- `blog-keyboard-spill.html` — Water on a Laptop Keyboard: The First Hour
+- `blog-black-screen-sound.html` — Sound, a Fan, and a Black Laptop Screen
+- `blog-flickering-screen.html` — A Laptop Screen That Flickers When the Lid Moves
+- `blog-broken-hinge.html` — A Laptop Hinge That Will Not Hold the Screen
+- `blog-swollen-battery.html` — A Swollen Laptop Battery: What to Do Before the Lid Is Forced Shut
+- `blog-laptop-running-slow.html` — Laptop Running Slow? Expert Repair and Performance Solutions
 - `blog-laptop-causes.html` — Laptop Not Turning On? Causes and Solutions
 - `blog-choose-service-center.html` — Best Laptop Service Center – How to Choose the Right Repair Shop
 - `blog-affordable-repair.html` — Affordable Laptop Repair Service – Quality Repairs at the Best Price
