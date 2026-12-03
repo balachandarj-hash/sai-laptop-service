@@ -358,5 +358,73 @@
   {
     "file": "blog-collect-the-same-laptop.webp",
     "scene": "a closed laptop being handed across a wooden shop counter"
+  },
+  {
+    "file": "blog-pen-drive-not-showing.webp",
+    "scene": "a small pen drive on a wooden desk next to a laptop with a USB port open"
+  },
+  {
+    "file": "blog-sleep-wont-wake.webp",
+    "scene": "a closed laptop on a desk with a small sleep indicator light glowing"
+  },
+  {
+    "file": "blog-fingerprint-reader-fails.webp",
+    "scene": "a laptop palm rest with a fingerprint sensor and a soft cloth beside it"
+  },
+  {
+    "file": "blog-beeps-on-boot.webp",
+    "scene": "a laptop open on a bench with a small memory stick beside it on a mat"
+  },
+  {
+    "file": "blog-lid-touches-keyboard.webp",
+    "scene": "a laptop lid half closed with a slight gap at one corner on a desk"
+  },
+  {
+    "file": "blog-stuck-on-maker-logo.webp",
+    "scene": "a laptop screen showing only a plain logo glow on a desk"
+  },
+  {
+    "file": "blog-shuts-off-with-charge-showing.webp",
+    "scene": "a laptop beside its charger on a desk with a battery icon faintly visible on the screen"
+  },
+  {
+    "file": "blog-video-calls-stutter.webp",
+    "scene": "a laptop on a desk showing a blurred video call window with no readable text"
+  },
+  {
+    "file": "blog-used-laptop-checks.webp",
+    "scene": "a used laptop on a wooden counter with a notepad and a pen beside it"
+  },
+  {
+    "file": "blog-keep-serial-and-papers.webp",
+    "scene": "a laptop on a desk beside a warranty card and a receipt, no readable text"
+  },
+  {
+    "file": "blog-usb-hub-drops-devices.webp",
+    "scene": "a small USB hub with cables on a laptop desk beside a mouse"
+  },
+  {
+    "file": "blog-brightness-keys-dead.webp",
+    "scene": "a laptop keyboard close up with the function row lit slightly"
+  },
+  {
+    "file": "blog-screen-stuck-sideways.webp",
+    "scene": "a laptop screen image turned on its side on a wooden desk with no readable text"
+  },
+  {
+    "file": "blog-burning-smell.webp",
+    "scene": "a laptop on a hard table with its charger unplugged beside it"
+  },
+  {
+    "file": "blog-screen-flicker-on-battery.webp",
+    "scene": "a laptop on a desk unplugged from its charger with a soft glow on the screen"
+  },
+  {
+    "file": "blog-laptop-dropped-once.webp",
+    "scene": "a laptop on a tiled floor with the lid slightly open and one corner dented"
+  },
+  {
+    "file": "blog-cleaning-the-screen-safely.webp",
+    "scene": "a soft microfibre cloth beside a laptop screen on a wooden desk with no readable text"
   }
 ]
