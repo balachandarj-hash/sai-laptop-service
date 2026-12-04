@@ -21,6 +21,7 @@ npm run dev
 - `why.html` — Why Choose Us
 - `gallery.html` — Gallery
 - `blog.html` — Blog index
+- `blog-forgotten-password.html` — A Windows Password You Can No Longer Type
 - `blog-popup-windows.html` — Pop-up Windows That Will Not Leave the Laptop Screen
 - `blog-slow-after-update.html` — A Laptop That Became Slow Right After an Update
 - `blog-blue-screen.html` — A Laptop That Shows a Blue Screen and Restarts
