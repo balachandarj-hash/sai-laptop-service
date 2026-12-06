@@ -21,6 +21,7 @@ npm run dev
 - `why.html` — Why Choose Us
 - `gallery.html` — Gallery
 - `blog.html` — Blog index
+- `blog-clicking-drive.html` — A Hard Disk That Clicks When the Laptop Starts
 - `blog-bitlocker-key.html` — A BitLocker Screen Asking for a Recovery Key
 - `blog-forgotten-password.html` — A Windows Password You Can No Longer Type
 - `blog-popup-windows.html` — Pop-up Windows That Will Not Leave the Laptop Screen
