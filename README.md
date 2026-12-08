@@ -21,6 +21,7 @@ npm run dev
 - `why.html` — Why Choose Us
 - `gallery.html` — Gallery
 - `blog.html` — Blog index
+- `blog-disk-full.html` — A Disk So Full the Laptop Can Barely Open a File
 - `blog-ssd-not-seen.html` — An SSD the Laptop No Longer Sees
 - `blog-clicking-drive.html` — A Hard Disk That Clicks When the Laptop Starts
 - `blog-bitlocker-key.html` — A BitLocker Screen Asking for a Recovery Key
