@@ -21,6 +21,7 @@ npm run dev
 - `why.html` — Why Choose Us
 - `gallery.html` — Gallery
 - `blog.html` — Blog index
+- `blog-battery-dies-fast.html` — A Battery That Dies Before Lunch
 - `blog-needs-more-memory.html` — Signs a Laptop Needs More Memory, Not a New Machine
 - `blog-disk-full.html` — A Disk So Full the Laptop Can Barely Open a File
 - `blog-ssd-not-seen.html` — An SSD the Laptop No Longer Sees
