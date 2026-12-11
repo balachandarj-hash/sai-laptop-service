@@ -21,6 +21,7 @@ npm run dev
 - `why.html` — Why Choose Us
 - `gallery.html` — Gallery
 - `blog.html` — Blog index
+- `blog-battery-not-charging.html` — A Battery Icon That Never Moves While Plugged In
 - `blog-battery-dies-fast.html` — A Battery That Dies Before Lunch
 - `blog-needs-more-memory.html` — Signs a Laptop Needs More Memory, Not a New Machine
 - `blog-disk-full.html` — A Disk So Full the Laptop Can Barely Open a File
