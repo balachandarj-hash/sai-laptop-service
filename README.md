@@ -21,6 +21,7 @@ npm run dev
 - `why.html` — Why Choose Us
 - `gallery.html` — Gallery
 - `blog.html` — Blog index
+- `blog-wrong-charger.html` — Using Another Laptop's Charger
 - `blog-hot-charger.html` — A Charger Brick That Is Too Hot to Hold
 - `blog-battery-not-charging.html` — A Battery Icon That Never Moves While Plugged In
 - `blog-battery-dies-fast.html` — A Battery That Dies Before Lunch
