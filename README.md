@@ -21,6 +21,7 @@ npm run dev
 - `why.html` — Why Choose Us
 - `gallery.html` — Gallery
 - `blog.html` — Blog index
+- `blog-loose-dc-jack.html` — A Power Socket That Wiggles in the Laptop Case
 - `blog-wrong-charger.html` — Using Another Laptop's Charger
 - `blog-hot-charger.html` — A Charger Brick That Is Too Hot to Hold
 - `blog-battery-not-charging.html` — A Battery Icon That Never Moves While Plugged In
