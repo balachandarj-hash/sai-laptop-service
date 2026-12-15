@@ -21,6 +21,8 @@ npm run dev
 - `why.html` — Why Choose Us
 - `gallery.html` — Gallery
 - `blog.html` — Blog index
+- `blog-lines-on-screen.html` — Coloured Lines Across a Laptop Screen
+- `blog-cracked-screen.html` — A Cracked Laptop Screen, and What Still Works Behind It
 - `blog-loose-dc-jack.html` — A Power Socket That Wiggles in the Laptop Case
 - `blog-wrong-charger.html` — Using Another Laptop's Charger
 - `blog-hot-charger.html` — A Charger Brick That Is Too Hot to Hold
