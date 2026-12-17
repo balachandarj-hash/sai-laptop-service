@@ -21,6 +21,7 @@ npm run dev
 - `why.html` — Why Choose Us
 - `gallery.html` — Gallery
 - `blog.html` — Blog index
+- `blog-dim-screen.html` — A Screen That Stays Dim at Full Brightness
 - `blog-lines-on-screen.html` — Coloured Lines Across a Laptop Screen
 - `blog-cracked-screen.html` — A Cracked Laptop Screen, and What Still Works Behind It
 - `blog-loose-dc-jack.html` — A Power Socket That Wiggles in the Laptop Case
