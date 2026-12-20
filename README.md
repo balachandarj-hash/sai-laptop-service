@@ -21,6 +21,7 @@ npm run dev
 - `why.html` — Why Choose Us
 - `gallery.html` — Gallery
 - `blog.html` — Blog index
+- `blog-missing-key.html` — A Laptop Key That Came Off
 - `blog-keyboard-lights.html` — Keyboard Lights That No Longer Come On
 - `blog-touchscreen-ghost.html` — A Touchscreen That Taps When Nobody Is Touching It
 - `blog-dim-screen.html` — A Screen That Stays Dim at Full Brightness
