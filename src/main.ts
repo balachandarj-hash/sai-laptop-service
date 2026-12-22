@@ -109,3 +109,58 @@ loadReviews?.addEventListener("click", () => {
   });
   loadReviews.hidden = true;
 });
+
+const lightbox = document.querySelector<HTMLDialogElement>("[data-gallery-lightbox]");
+const galleryTriggers = [...document.querySelectorAll<HTMLButtonElement>("[data-gallery-trigger]")];
+
+if (lightbox && galleryTriggers.length > 0) {
+  const lightboxImg = lightbox.querySelector<HTMLImageElement>("[data-lightbox-img]");
+  const lightboxCaption = lightbox.querySelector<HTMLElement>("[data-lightbox-caption]");
+  const closeBtn = lightbox.querySelector<HTMLButtonElement>("[data-lightbox-close]");
+  const prevBtn = lightbox.querySelector<HTMLButtonElement>("[data-lightbox-prev]");
+  const nextBtn = lightbox.querySelector<HTMLButtonElement>("[data-lightbox-next]");
+  let activeIndex = 0;
+
+  const showPhoto = (index: number): void => {
+    activeIndex = (index + galleryTriggers.length) % galleryTriggers.length;
+    const trigger = galleryTriggers[activeIndex];
+    const thumb = trigger.querySelector<HTMLImageElement>("img");
+    const caption = trigger.closest("figure")?.querySelector("figcaption");
+    if (lightboxImg && thumb) {
+      lightboxImg.src = thumb.currentSrc || thumb.src;
+      lightboxImg.alt = thumb.alt;
+    }
+    if (lightboxCaption) {
+      const title = caption?.querySelector("strong")?.textContent?.trim() ?? "";
+      const detail = caption?.querySelector("span")?.textContent?.trim() ?? "";
+      lightboxCaption.textContent = detail ? `${title} — ${detail}` : title;
+    }
+  };
+
+  galleryTriggers.forEach((trigger, index) => {
+    trigger.addEventListener("click", () => {
+      showPhoto(index);
+      if (!lightbox.open) lightbox.showModal();
+    });
+  });
+
+  closeBtn?.addEventListener("click", () => lightbox.close());
+  prevBtn?.addEventListener("click", () => showPhoto(activeIndex - 1));
+  nextBtn?.addEventListener("click", () => showPhoto(activeIndex + 1));
+
+  lightbox.addEventListener("click", (event) => {
+    if (event.target === lightbox || (event.target as HTMLElement).classList.contains("gallery-lightbox-frame")) {
+      lightbox.close();
+    }
+  });
+
+  lightbox.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowLeft") {
+      event.preventDefault();
+      showPhoto(activeIndex - 1);
+    } else if (event.key === "ArrowRight") {
+      event.preventDefault();
+      showPhoto(activeIndex + 1);
+    }
+  });
+}
