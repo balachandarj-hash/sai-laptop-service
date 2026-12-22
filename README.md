@@ -21,6 +21,7 @@ npm run dev
 - `why.html` — Why Choose Us
 - `gallery.html` — Gallery
 - `blog.html` — Blog index
+- `blog-speaker-crackle.html` — Speakers That Crackle When the Volume Is Up
 - `blog-palm-clicks-pad.html` — The Touchpad Clicks While You Type
 - `blog-missing-key.html` — A Laptop Key That Came Off
 - `blog-keyboard-lights.html` — Keyboard Lights That No Longer Come On
