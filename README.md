@@ -21,6 +21,7 @@ npm run dev
 - `why.html` — Why Choose Us
 - `gallery.html` — Gallery
 - `blog.html` — Blog index
+- `blog-webcam-black.html` — A Webcam That Shows a Black Picture
 - `blog-mic-not-heard.html` — A Microphone Meetings Cannot Hear
 - `blog-speaker-crackle.html` — Speakers That Crackle When the Volume Is Up
 - `blog-palm-clicks-pad.html` — The Touchpad Clicks While You Type
