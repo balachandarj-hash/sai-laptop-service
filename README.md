@@ -21,6 +21,7 @@ npm run dev
 - `why.html` — Why Choose Us
 - `gallery.html` — Gallery
 - `blog.html` — Blog index
+- `blog-student-exam-laptop.html` — A Student Laptop That Has to Last Through Exams
 - `blog-after-power-cut.html` — A Laptop That Will Not Start After a Power Cut
 - `blog-monsoon-moisture.html` — Monsoon Moisture Inside a Laptop
 - `blog-heat-on-a-bed.html` — Why a Laptop Overheats on a Bed or a Cushion
