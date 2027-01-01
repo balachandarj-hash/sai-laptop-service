@@ -21,6 +21,7 @@ npm run dev
 - `why.html` — Why Choose Us
 - `gallery.html` — Gallery
 - `blog.html` — Blog index
+- `blog-apple-battery-service.html` — An Apple Laptop That Says the Battery Needs Service
 - `blog-dock-only-fault.html` — A Laptop That Misbehaves Only When It Is Docked
 - `blog-gaming-laptop-heat.html` — A Gaming Laptop Whose Fan Roars During Play
 - `blog-student-exam-laptop.html` — A Student Laptop That Has to Last Through Exams
